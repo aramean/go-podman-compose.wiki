@@ -1,5 +1,11 @@
 Usage for podman-compose
 
+## Create and start containers
+`podman-compose up`
+
+## Stop and remove containers, networks
+`podman-compose down`
+
 ## List containers
 `podman-compose ps`
 
@@ -9,5 +15,5 @@ Usage for podman-compose
 ## Stop services
 `podman-compose stop`
 
-## Show Podman-Compose version information<br>
+## Show Podman-Compose version information
 `podman-compose version`
