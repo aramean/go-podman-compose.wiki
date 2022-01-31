@@ -9,6 +9,9 @@ Usage for podman-compose
 ## List containers
 `podman-compose ps`
 
+## Restart containers
+`podman-compose restart`
+
 ## Start services
 `podman-compose start`
 
