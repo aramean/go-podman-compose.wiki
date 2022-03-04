@@ -21,11 +21,11 @@
 - [ ] container_name
 - [ ] cpu_rt_runtime, cpu_rt_period
 - [ ] device_cgroup_rules
-- [ ] devices
+- [x] devices
 - [ ] depends_on
 - [x] dns
-- [ ] dns_opt
-- [ ] dns_search
+- [x] dns_opt
+- [x] dns_search
 - [ ] entrypoint
 - [x] env_file
 - [x] environment
