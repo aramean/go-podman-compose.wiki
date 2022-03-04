@@ -9,7 +9,7 @@
   - [ ] dockerfile
   - [ ] args
   - [ ] cache_from
-- [x] extra_hosts
+  - [x] extra_hosts
   - [ ] isolation
   - [ ] labels
   - [ ] network
@@ -43,6 +43,47 @@
 - [ ] logging
 - [ ] network_mode
 - [ ] networks
+  - [ ] aliases
+  - [ ] ipv4_address, ipv6_address
+  - [ ] link_local_ips
+  - [ ] priority
+- [ ] pid
+- [ ] pids_limit
+- [x] platform
+- [x] ports
+- [ ] runtime
+- [ ] scale
+- [ ] security_opt
+- [ ] stop_grace_period
+- [ ] stop_signal
+- [ ] storage_opt
+- [ ] sysctls
+- [ ] tmpfs
+- [ ] ulimits
+- [ ] userns_mode
+- [ ] volumes
+  - [ ] Short syntax
+  - [ ] Long syntax
+- [ ] volume_driver
+- [ ] volumes_from
+- [ ] restart
+- [ ] cpu_count, cpu_percent, cpu_shares, cpu_period, cpu_quota, cpus, cpuset, domainname, hostname, ipc, mac_address, mem_limit, memswap_limit, mem_swappiness, mem_reservation, oom_kill_disable, oom_score_adj, privileged, read_only, shm_size, stdin_open, tty, user, working_dir
+
+#### [Specifying durations](https://docs.docker.com/compose/compose-file/compose-file-v2/#specifying-durations)
+ - [ ] us
+ - [ ] ms
+ - [ ] s
+ - [ ] m 
+ - [ ] h
+
+#### [Specifying byte values](https://docs.docker.com/compose/compose-file/compose-file-v2/#specifying-byte-values)
+ - [ ] b
+ - [ ] k
+ - [ ] m
+ - [ ] g
+ - [ ] kb
+ - [ ] mb
+ - [ ] gb
 
 #### [Volume configuration reference](https://docs.docker.com/compose/compose-file/compose-file-v2/#volume-configuration-reference)
 - [ ] driver
