@@ -47,7 +47,7 @@
   - [ ] ipv4_address, ipv6_address
   - [ ] link_local_ips
   - [ ] priority
-- [ ] pid
+- [x] pid
 - [ ] pids_limit
 - [x] platform
 - [x] ports
