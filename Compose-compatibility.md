@@ -51,8 +51,13 @@
 - [ ] pids_limit
 - [x] platform
 - [x] ports
+  - [ ] Short syntax
+  - [ ] Long syntax
 - [ ] runtime
 - [ ] scale
+- [ ] secrets
+  - [ ] Short syntax
+  - [ ] Long syntax
 - [ ] security_opt
 - [ ] stop_grace_period
 - [ ] stop_signal
@@ -101,6 +106,10 @@
 - [ ] labels
 - [ ] external
 - [ ] name
+
+#### [Configs configuration reference](https://docs.docker.com/compose/compose-file/compose-file-v3/#configs-configuration-reference)
+
+#### [Secrets configuration reference](https://docs.docker.com/compose/compose-file/compose-file-v3/#secrets-configuration-reference)
 
 #### [Variable substitution](https://docs.docker.com/compose/compose-file/compose-file-v2/#variable-substitution)
 - [x] ${VARIABLE:-default}
