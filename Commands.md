@@ -1,4 +1,4 @@
-Usage for podman-compose
+Commands available with podman-compose:
 
 ### Create and start containers
 `podman-compose up`
