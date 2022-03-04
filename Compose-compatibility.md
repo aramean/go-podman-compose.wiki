@@ -1,4 +1,11 @@
 ### Supported:
-- [ ] name
+- [ ] Network configuration reference (driver)
+- [ ] Network configuration reference (driver_opts)
+- [ ] Network configuration reference (enable_ipv6)
+- [ ] Network configuration reference (ipam)
+- [ ] Network configuration reference (internal)
+- [ ] Network configuration reference (labels)
+- [ ] Network configuration reference (external)
+- [ ] Network configuration reference (name)
 - [x] Variable substitution
 - [ ] Extension fields
