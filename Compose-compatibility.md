@@ -18,7 +18,7 @@
 - [ ] cap_add, cap_drop
 - [ ] cgroup_parent
 - [ ] command
-- [ ] container_name
+- [x] container_name
 - [ ] cpu_rt_runtime, cpu_rt_period
 - [ ] device_cgroup_rules
 - [x] devices
