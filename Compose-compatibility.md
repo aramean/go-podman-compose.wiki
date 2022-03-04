@@ -38,7 +38,7 @@
 - [x] image
 - [x] init
 - [ ] isolation
-- [ ] labels
+- [x] labels
 - [ ] links
 - [ ] logging
 - [ ] network_mode
