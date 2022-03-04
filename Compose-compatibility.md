@@ -1,5 +1,4 @@
-## Version 3
-### Extension fields
-
-## Version 2
-### Extension fields
+### Supported:
+- [ ] name
+- [x] Variable substitution
+- [ ] Extension fields
