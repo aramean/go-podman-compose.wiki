@@ -1,4 +1,9 @@
 ### Supported:
+- [ ] Volume configuration reference (driver)
+- [ ] Volume configuration reference (driver_opts)
+- [ ] Volume configuration reference (external)
+- [ ] Volume configuration reference (labels)
+- [ ] Volume configuration reference (name)
 - [ ] Network configuration reference (driver)
 - [ ] Network configuration reference (driver_opts)
 - [ ] Network configuration reference (enable_ipv6)
