@@ -48,7 +48,7 @@
   - [ ] link_local_ips
   - [ ] priority
 - [x] pid
-- [ ] pids_limit
+- [x] pids_limit
 - [x] platform
 - [x] ports
   - [ ] Short syntax
@@ -60,10 +60,10 @@
   - [ ] Long syntax
 - [ ] security_opt
 - [ ] stop_grace_period
-- [ ] stop_signal
+- [x] stop_signal
 - [ ] storage_opt
-- [ ] sysctls
-- [ ] tmpfs
+- [x] sysctls
+- [x] tmpfs
 - [ ] ulimits
 - [ ] userns_mode
 - [ ] volumes
