@@ -88,9 +88,9 @@
 - [x] hostname
 - [x] ipc
 - [x] mac_address
-- [ ] mem_limit
-- [ ] memswap_limit
-- [ ] mem_swappiness
+- [x] mem_limit
+- [x] memswap_limit
+- [x] mem_swappiness
 - [x] mem_reservation
 - [x] oom_kill_disable
 - [x] oom_score_adj
