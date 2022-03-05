@@ -17,8 +17,8 @@
   - [ ] network
   - [ ] shm-size
   - [ ] target
-- [ ] cap_add
-- [ ] cap_drop
+- [x] cap_add
+- [x] cap_drop
 - [x] cgroup_parent
 - [ ] command
 - [x] container_name
