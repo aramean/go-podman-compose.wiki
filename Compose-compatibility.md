@@ -19,11 +19,11 @@
   - [ ] target
 - [ ] cap_add
 - [ ] cap_drop
-- [ ] cgroup_parent
+- [x] cgroup_parent
 - [ ] command
 - [x] container_name
-- [ ] cpu_rt_runtime
-- [ ] cpu_rt_period
+- [x] cpu_rt_runtime
+- [x] cpu_rt_period
 - [ ] device_cgroup_rules
 - [x] devices
 - [ ] depends_on
@@ -83,7 +83,7 @@
 - [x] cpu_period
 - [x] cpu_quota
 - [x] cpus
-- [ ] cpuset
+- [x] cpuset
 - [ ] domainname
 - [x] hostname
 - [x] ipc
