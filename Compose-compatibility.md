@@ -94,13 +94,13 @@
 - [ ] mem_reservation
 - [ ] oom_kill_disable
 - [ ] oom_score_adj
-- [ ] privileged
+- [x] privileged
 - [ ] read_only
 - [ ] shm_size
 - [ ] stdin_open
-- [ ] tty
-- [ ] user
-- [ ] working_dir
+- [x] tty
+- [x] user
+- [x] working_dir
 
 #### [Specifying durations](https://docs.docker.com/compose/compose-file/compose-file-v2/#specifying-durations)
  - [ ] us
