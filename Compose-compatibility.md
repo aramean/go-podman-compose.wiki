@@ -1,7 +1,9 @@
 #### [Service configuration reference](https://docs.docker.com/compose/compose-file/compose-file-v2/#service-configuration-reference)
 - [ ] blkio_config
-  - [ ] device_read_bps, device_write_bps
-  - [ ] device_read_iops, device_write_iops
+  - [ ] device_read_bps
+  - [ ] device_write_bps
+  - [ ] device_read_iops
+  - [ ] device_write_iops
   - [ ] weight
   - [ ] weight_device
 - [ ] build
@@ -15,11 +17,13 @@
   - [ ] network
   - [ ] shm-size
   - [ ] target
-- [ ] cap_add, cap_drop
+- [ ] cap_add
+- [ ] cap_drop
 - [ ] cgroup_parent
 - [ ] command
 - [x] container_name
-- [ ] cpu_rt_runtime, cpu_rt_period
+- [ ] cpu_rt_runtime
+- [ ] cpu_rt_period
 - [ ] device_cgroup_rules
 - [x] devices
 - [ ] depends_on
@@ -44,7 +48,8 @@
 - [ ] network_mode
 - [ ] networks
   - [ ] aliases
-  - [ ] ipv4_address, ipv6_address
+  - [ ] ipv4_address
+  - [ ] ipv6_address
   - [ ] link_local_ips
   - [ ] priority
 - [x] pid
@@ -72,7 +77,30 @@
 - [ ] volume_driver
 - [ ] volumes_from
 - [x] restart
-- [ ] cpu_count, cpu_percent, cpu_shares, cpu_period, cpu_quota, cpus, cpuset, domainname, hostname, ipc, mac_address, mem_limit, memswap_limit, mem_swappiness, mem_reservation, oom_kill_disable, oom_score_adj, privileged, read_only, shm_size, stdin_open, tty, user, working_dir
+- [ ] cpu_count
+- [ ] cpu_percent
+- [ ] cpu_shares
+- [ ] cpu_period
+- [ ] cpu_quota
+- [ ] cpus
+- [ ] cpuset
+- [ ] domainname
+- [ ] hostname
+- [ ] ipc
+- [ ] mac_address
+- [ ] mem_limit
+- [ ] memswap_limit
+- [ ] mem_swappiness
+- [ ] mem_reservation
+- [ ] oom_kill_disable
+- [ ] oom_score_adj
+- [ ] privileged
+- [ ] read_only
+- [ ] shm_size
+- [ ] stdin_open
+- [ ] tty
+- [ ] user
+- [ ] working_dir
 
 #### [Specifying durations](https://docs.docker.com/compose/compose-file/compose-file-v2/#specifying-durations)
  - [ ] us
