@@ -86,17 +86,17 @@
 - [ ] cpuset
 - [ ] domainname
 - [ ] hostname
-- [ ] ipc
+- [x] ipc
 - [ ] mac_address
 - [ ] mem_limit
 - [ ] memswap_limit
 - [ ] mem_swappiness
-- [ ] mem_reservation
-- [ ] oom_kill_disable
-- [ ] oom_score_adj
+- [x] mem_reservation
+- [x] oom_kill_disable
+- [x] oom_score_adj
 - [x] privileged
-- [ ] read_only
-- [ ] shm_size
+- [x] read_only
+- [x] shm_size
 - [ ] stdin_open
 - [x] tty
 - [x] user
