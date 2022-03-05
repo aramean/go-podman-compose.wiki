@@ -103,11 +103,11 @@
 - [x] working_dir
 
 #### [Specifying durations](https://docs.docker.com/compose/compose-file/compose-file-v2/#specifying-durations)
- - [ ] us
- - [ ] ms
- - [ ] s
- - [ ] m 
- - [ ] h
+ - [x] us
+ - [x] ms
+ - [x] s
+ - [x] m 
+ - [x] h
 
 #### [Specifying byte values](https://docs.docker.com/compose/compose-file/compose-file-v2/#specifying-byte-values)
  - [ ] b
