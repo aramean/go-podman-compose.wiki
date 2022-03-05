@@ -1,11 +1,11 @@
 #### [Service configuration reference](https://docs.docker.com/compose/compose-file/compose-file-v2/#service-configuration-reference)
-- [ ] blkio_config
-  - [ ] device_read_bps
-  - [ ] device_write_bps
-  - [ ] device_read_iops
-  - [ ] device_write_iops
-  - [ ] weight
-  - [ ] weight_device
+- [x] blkio_config
+  - [x] device_read_bps
+  - [x] device_write_bps
+  - [x] device_read_iops
+  - [x] device_write_iops
+  - [x] weight
+  - [x] weight_device
 - [ ] build
   - [ ] context
   - [ ] dockerfile
