@@ -87,7 +87,7 @@
 - [ ] domainname
 - [ ] hostname
 - [x] ipc
-- [ ] mac_address
+- [x] mac_address
 - [ ] mem_limit
 - [ ] memswap_limit
 - [ ] mem_swappiness
