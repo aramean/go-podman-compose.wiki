@@ -79,13 +79,13 @@
 - [x] restart
 - [ ] cpu_count
 - [ ] cpu_percent
-- [ ] cpu_shares
-- [ ] cpu_period
-- [ ] cpu_quota
-- [ ] cpus
+- [x] cpu_shares
+- [x] cpu_period
+- [x] cpu_quota
+- [x] cpus
 - [ ] cpuset
 - [ ] domainname
-- [ ] hostname
+- [x] hostname
 - [x] ipc
 - [x] mac_address
 - [ ] mem_limit
