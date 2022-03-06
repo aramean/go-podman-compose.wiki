@@ -41,7 +41,12 @@ The following specifications below define a unified 2.x and 3.x file format, who
 - [ ] external_links
 - [x] extra_hosts
 - [ ] group_add
-- [ ] healthcheck
+- [x] healthcheck
+  - [ ] test
+  - [x] interval
+  - [x] timeout
+  - [x] retries
+  - [x] start_period
 - [x] image
 - [x] init
 - [ ] isolation
@@ -92,7 +97,7 @@ The following specifications below define a unified 2.x and 3.x file format, who
   - [x] nice
   - [x] rtprio
   - [x] chroot
-- [ ] userns_mode
+- [x] userns_mode
 - [ ] volumes
   - [ ] Short syntax
   - [ ] Long syntax
@@ -119,7 +124,7 @@ The following specifications below define a unified 2.x and 3.x file format, who
 - [x] privileged
 - [x] read_only
 - [x] shm_size
-- [ ] stdin_open
+- [x] stdin_open
 - [x] tty
 - [x] user
 - [x] working_dir
