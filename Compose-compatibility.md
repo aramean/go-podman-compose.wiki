@@ -72,7 +72,26 @@ The following specifications below define a unified 2.x and 3.x file format, who
 - [ ] storage_opt
 - [x] sysctls
 - [x] tmpfs
-- [ ] ulimits
+- [x] ulimits
+  - [x] Core
+  - [x] Data
+  - [x] Fsize
+  - [x] Memlock
+  - [x] Nofile
+  - [x] Rss
+  - [x] Stack
+  - [x] Cpu
+  - [x] Nproc
+  - [x] As
+  - [x] Maxlogins
+  - [x] Maxsyslogins
+  - [x] Priority
+  - [x] Locks
+  - [x] Sigpending
+  - [x] Msgqueue
+  - [x] Nice
+  - [x] Rtprio
+  - [x] Chroot
 - [ ] userns_mode
 - [ ] volumes
   - [ ] Short syntax
