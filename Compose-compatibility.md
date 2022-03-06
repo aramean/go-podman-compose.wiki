@@ -1,3 +1,6 @@
+Podman Compose is defined by the [Compose Specification](https://compose-spec.io/). \
+The following specifications below define a unified 2.x and 3.x file format, whose properties are inherited from both formats.
+
 #### [Service configuration reference](https://docs.docker.com/compose/compose-file/compose-file-v2/#service-configuration-reference)
 - [x] blkio_config
   - [x] device_read_bps
