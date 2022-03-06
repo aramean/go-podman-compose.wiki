@@ -110,13 +110,13 @@
  - [x] h
 
 #### [Specifying byte values](https://docs.docker.com/compose/compose-file/compose-file-v2/#specifying-byte-values)
- - [ ] b
- - [ ] k
- - [ ] m
- - [ ] g
- - [ ] kb
- - [ ] mb
- - [ ] gb
+ - [x] b
+ - [x] k
+ - [x] m
+ - [x] g
+ - [x] kb
+ - [x] mb
+ - [x] gb
 
 #### [Volume configuration reference](https://docs.docker.com/compose/compose-file/compose-file-v2/#volume-configuration-reference)
 - [ ] driver
