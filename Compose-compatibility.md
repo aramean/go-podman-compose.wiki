@@ -72,7 +72,7 @@ The following specifications below define a unified 2.x and 3.x file format, who
   - [ ] Short syntax
   - [ ] Long syntax
 - [ ] security_opt
-- [ ] stop_grace_period
+- [x] stop_grace_period
 - [x] stop_signal
 - [ ] storage_opt
 - [x] sysctls
