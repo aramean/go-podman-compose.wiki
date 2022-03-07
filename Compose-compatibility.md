@@ -74,7 +74,7 @@ The following specifications below define a unified 2.x and 3.x file format, who
 - [x] security_opt
 - [x] stop_grace_period
 - [x] stop_signal
-- [ ] storage_opt
+- [x] storage_opt
 - [x] sysctls
 - [x] tmpfs
 - [x] ulimits
