@@ -52,7 +52,7 @@ The following specifications below define a unified 2.x and 3.x file format, who
 - [ ] isolation
 - [x] labels
 - [ ] links
-- [ ] logging
+- [x] logging
 - [ ] network_mode
 - [ ] networks
   - [ ] aliases
