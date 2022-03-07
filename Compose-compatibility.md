@@ -33,7 +33,7 @@ The following specifications below define a unified 2.x and 3.x file format, who
 - [x] dns
 - [x] dns_opt
 - [x] dns_search
-- [ ] entrypoint
+- [x] entrypoint
 - [x] env_file
 - [x] environment
 - [x] expose
@@ -42,7 +42,7 @@ The following specifications below define a unified 2.x and 3.x file format, who
 - [x] extra_hosts
 - [ ] group_add
 - [x] healthcheck
-  - [ ] test
+  - [x] test
   - [x] interval
   - [x] timeout
   - [x] retries
