@@ -71,7 +71,7 @@ The following specifications below define a unified 2.x and 3.x file format, who
 - [ ] secrets
   - [ ] Short syntax
   - [ ] Long syntax
-- [ ] security_opt
+- [x] security_opt
 - [x] stop_grace_period
 - [x] stop_signal
 - [ ] storage_opt
