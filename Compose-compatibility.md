@@ -9,12 +9,12 @@ The following specifications below define a unified 2.x and 3.x file format, who
   - [x] device_write_iops
   - [x] weight
   - [x] weight_device
-- [ ] build
-  - [ ] context
-  - [ ] dockerfile
+- [x] build
+  - [x] context
+  - [x] dockerfile
   - [ ] args
   - [ ] cache_from
-  - [x] extra_hosts
+  - [ ] extra_hosts
   - [ ] isolation
   - [ ] labels
   - [ ] network
