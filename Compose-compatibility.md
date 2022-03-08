@@ -168,7 +168,7 @@ The following specifications below define a unified 2.x and 3.x file format, who
 
 #### [Variable substitution](https://docs.docker.com/compose/compose-file/compose-file-v2/#variable-substitution)
 - [x] ${VARIABLE:-default}
-- [x] ${VARIABLE-default}
+- [ ] ${VARIABLE-default}
 - [ ] ${VARIABLE:?err}
 - [ ] ${VARIABLE?err}
 
