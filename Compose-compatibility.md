@@ -168,9 +168,9 @@ The following specifications below define a unified 2.x and 3.x file format, who
 
 #### [Variable substitution](https://docs.docker.com/compose/compose-file/compose-file-v2/#variable-substitution)
 - [x] ${VARIABLE:-default}
-- [ ] ${VARIABLE-default}
-- [ ] ${VARIABLE:?err}
-- [ ] ${VARIABLE?err}
+- [x] ${VARIABLE-default}
+- [x] ${VARIABLE:?err}
+- [x] ${VARIABLE?err}
 
 #### [Extension fields](https://docs.docker.com/compose/compose-file/compose-file-v2/#extension-fields)
 - [ ] YAML anchors
