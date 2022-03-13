@@ -12,14 +12,14 @@ The following specifications below define a unified 2.x and 3.x file format, who
 - [x] build
   - [x] context
   - [x] dockerfile
-  - [ ] args
+  - [x] args
   - [ ] cache_from
   - [ ] extra_hosts
   - [ ] isolation
-  - [ ] labels
+  - [x] labels
   - [ ] network
-  - [ ] shm-size
-  - [ ] target
+  - [x] shm-size
+  - [x] target
 - [x] cap_add
 - [x] cap_drop
 - [x] cgroup_parent
